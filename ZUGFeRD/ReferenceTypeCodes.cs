@@ -168,6 +168,10 @@ namespace s2industries.ZUGFeRD
         /// Referenznummer vergeben vom Käufer für einen Vertrag (z.B. Abkommennummer)
         /// </summary>
         BC,
+        /// <summary>
+        /// Lot/Batch number
+        /// </summary>
+        BT,
 
         /// <summary>
         /// Gutschrift
