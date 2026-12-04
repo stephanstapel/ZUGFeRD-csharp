@@ -1,12 +1,15 @@
-## Maintenance ends on November 30, 2026
+## Maintenance ended on November 30, 2026
 
-ZUGFeRD-csharp is entering its final maintenance phase. My maintenance of this project will end on November 30, 2026.
+ZUGFeRD-csharp is no longer maintained. Maintenance of this project ended on November 30, 2026. The NuGet packages are marked as deprecated (Legacy), and this repository is archived.
 
-Until that date, maintenance will be limited to selected significant bug fixes and the review of reported security issues. No new features or support for new versions of invoicing standards are planned. There are no guaranteed response or resolution times.
+### Where is the source code?
 
-From December 1, 2026, the NuGet packages will be marked as deprecated (Legacy), and this repository will be archived.
+The source code has been removed from the default branch. The complete history remains available:
 
-Existing releases and source code will remain available under their existing open-source license. You may continue using them or maintain an independent fork. This does not imply compatibility with future standards, validators, or runtime versions.
+- Final state of the source code: tag [`legacy-final`](https://github.com/stephanstapel/ZUGFeRD-csharp/tree/legacy-final)
+- All previous versions: [tags and releases](https://github.com/stephanstapel/ZUGFeRD-csharp/tags)
+
+Existing releases and source code remain available under their existing open-source license. You may continue using them or maintain an independent fork. This does not imply compatibility with future standards, validators, or runtime versions.
 
 Active development, support for evolving standards, and commercial support continue in FactoorSharp, the commercial successor:
 
